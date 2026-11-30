@@ -5,3 +5,6 @@ database/seed.sql
 .env
 .pytest_cache/
 .coverage
+
+# Microsoft Office temporary lock files
+~$*

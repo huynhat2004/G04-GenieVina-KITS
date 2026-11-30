@@ -1,6 +1,8 @@
 # Kịch bản thuyết trình và demo
 
-File chỉnh sửa được: [Genie-Vina.pptx](Genie-Vina.pptx), 13 slide bằng tiếng Anh, gồm cả speaker notes. Sinh lại bằng `python scripts/build_presentation.py` sau khi cài `requirements-tools.txt`.
+File chỉnh sửa được: [Genie-Vina.pptx](Genie-Vina.pptx), 13 slide bằng tiếng Anh, gồm cả speaker notes. Bản trực quan sử dụng sơ đồ kiến trúc, ERD có đường nối PK/FK, bảng phân quyền, luồng trạng thái, timeline thanh toán và biểu đồ doanh thu 30 ngày. Các sơ đồ, bảng và biểu đồ đều chỉnh sửa được trong PowerPoint; số liệu biểu đồ lấy từ seed mặc định 26/10–24/11/2026. Sinh lại bằng `python scripts/build_presentation.py` sau khi cài `requirements-tools.txt`.
+
+Tài liệu Word dùng để luyện nói: [Genie-Vina-Kich-ban-thuyet-trinh.docx](Genie-Vina-Kich-ban-thuyet-trinh.docx), gồm lời nói tiếng Việt theo 13 slide, chuẩn bị môi trường, demo 10 bước, 24 câu hỏi–trả lời và checklist. Sinh lại bằng `python scripts/build_speaking_notes.py` sau khi cài `requirements-tools.txt`.
 
 ## Phân bổ 10–12 phút
 
